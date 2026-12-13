@@ -1,0 +1,7 @@
+{
+  "name": "baseline-web-skill",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    { "name": "baseline-web", "source": "./", "description": "Offline web guides for coding agents, checked against your Baseline target.", "version": "0.1.0" }
+  ]
+}
