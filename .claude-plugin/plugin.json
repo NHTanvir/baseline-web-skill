@@ -1,0 +1,9 @@
+{
+  "name": "baseline-web",
+  "version": "0.1.0",
+  "description": "Offline web guides for coding agents, checked against your Baseline target.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/baseline-web-skill",
+  "repository": "https://github.com/NHTanvir/baseline-web-skill",
+  "license": "MIT"
+}
