@@ -1,0 +1,20 @@
+.account {
+  anchor-name: --account;
+}
+
+.menu {
+  background: light-dark(white, #101828);
+  position-anchor: --account;
+}
+
+/* The menu also works in its default place, so this is safe. */
+@supports (position-area: bottom) {
+  .menu {
+    position-area: bottom span-right;
+  }
+}
+
+/* baseline-ok: text-wrap-pretty - only nicer line breaks */
+.menu p {
+  text-wrap: pretty;
+}
