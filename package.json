@@ -1,0 +1,24 @@
+{
+  "name": "baseline-web-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "baseline-web-skill is a Markdown skill that gives AI agents offline web guidance checked against your Baseline target.",
+  "keywords": ["agent-skills", "claude-code", "ai-agents", "web-development", "frontend", "css", "html", "baseline", "web-features", "browser-compatibility", "browserslist", "progressive-enhancement", "codex", "skill-md", "javascript"],
+  "homepage": "https://github.com/NHTanvir/baseline-web-skill",
+  "repository": { "type": "git", "url": "git+https://github.com/NHTanvir/baseline-web-skill.git" },
+  "license": "MIT",
+  "author": "NHTanvir",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "refresh": "node tools/refresh-data.mjs",
+    "typecheck": "tsc",
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "check": "npm run -s typecheck && node tools/refresh-data.mjs --check && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.0.2",
+    "web-features": "3.50.0"
+  }
+}
